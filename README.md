@@ -37,23 +37,21 @@ Tecnologias e ferramentas que utilizo ou estou explorando:
 
 ### Linguagens de programação
 
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,c,cpp,php" />
+<img src="https://skillicons.dev/icons?i=python,java,c" />
 
 ### Desenvolvimento Web
 
-<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,bootstrap" />
+<img src="https://skillicons.dev/icons?i=html,css" />
 
 ### Banco de dados
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase" />
+<img src="https://skillicons.dev/icons?i=mysql,firebase" />
 
 ### Ferramentas e ambientes
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,idea,docker,linux" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" />
 
 </div>
-
-> Personalize esta seção removendo as tecnologias que não utiliza e adicionando as que conhece.
 
 ---
 
@@ -114,7 +112,5 @@ Estou aberto a trocar conhecimentos, compartilhar experiências e conhecer pesso
 <img src="https://komarev.com/ghpvc/?username=smfischborn-alt&label=Visualiza%C3%A7%C3%B5es+do+perfil&color=36BCF7&style=flat" alt="Visualizações do perfil"/>
 
 <br/>
-
-*"A melhor maneira de aprender é colocando a mão na massa."*
 
 </div>
